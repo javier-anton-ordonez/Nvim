@@ -1,0 +1,20 @@
+{
+  "Arduino setup/loop": {
+    "prefix": "arduino",
+    "body": [
+      "void setup() {",
+      "\t${1:// Initialization code}",
+      "}",
+      "",
+      "void loop() {",
+      "\t${2:// Main code}",
+      "}"
+    ],
+    "description": "Esqueleto Arduino"
+  },
+  "Serial.begin": {
+    "prefix": "sbegin",
+    "body": ["Serial.begin(${1:9600});"],
+    "description": "Serial.begin"
+  }
+}
